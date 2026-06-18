@@ -1,0 +1,789 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body{
+    background: #0b1320;
+    color: #e2e8f0;
+}
+
+#tick{
+    color:#94a3b8;
+}
+
+/* Navbar */
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    padding:25px 20px;
+    width:100%;
+    margin:auto;
+    background: #111c2e;
+    color: #e5e7eb;
+    margin-bottom:2px;
+    position: fixed;
+    z-index: 100;
+}
+
+.navbar h1{
+    font-size:1rem;
+    font-weight:bold;
+    margin-right: auto;
+    color: #22c55e;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+    color:whitesmoke;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#e2e8f0;
+    font-size:0.95rem;
+    font-weight:bold;
+}
+
+
+.menu a:hover{
+    transition: 1s;
+    scale:1.50;
+    color:#f59e0b;
+}
+
+/* Hi, I'm Srabanty Sarkara Priya */
+
+
+main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+    padding:120px 80px 0;
+    margin-bottom: 200px;
+}
+
+.hero-text{
+    color:white;
+}
+
+.hero-text h1{
+    color: #22c55e;
+    font-size:4rem;
+    margin: 10px 0;
+    
+}
+
+/* Animation type name */
+
+
+.hero-text h2{
+    font-size:3rem;
+       color: #94a3b8 ;
+}
+
+
+
+.typing {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid rgb(63, 78, 167);
+    width: 0;
+    animation: typing 6s steps(20, end) infinite;
+}
+
+/* typing + pause combined */
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    40% {
+        width: 100%;
+    }
+    60% {
+        width: 100%; /* এখানে 2s pause effect */
+    }
+    100% {
+        width: 0;
+    }
+}
+
+/* animation end */
+
+.hero-text p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+.hero-image img{
+    width:400px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+    position:relative;
+    /* top:10px; */
+    transition: 0.3s;
+
+}
+
+.hero-image img:hover{
+    transform: scale(1.07);
+}
+
+/* Hi, I'm Srabanty Sarkara Priya */
+
+
+/* My projects */
+
+.projects{
+    text-align: center;
+    color: white;
+    padding: 80px 20px 150px;
+    margin-bottom:20px;
+    /* border-bottom: 3rem solid gray; */
+}
+
+/* .projects h2{
+    color: #06b6d4;
+    background-color:#0b1320 ;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+
+} */
+
+
+.projects h2{
+    font-size: 3rem;
+    font-family: sans-serif; 
+    border:2px solid black;
+    color: #06b6d4;
+    display: flex;
+    height:100px;
+    width:300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+
+    margin: 0 auto;
+    margin-bottom:50px;
+}
+
+.projects h2:hover{
+    transition: 1s;
+    scale:1.30;
+
+}
+
+
+.projects p{
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.project-img{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.project-img img{
+    width: 100%;
+    max-width: 550px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255,255,255,.3);
+    transition: 0.3s;
+
+}
+
+.project-img img:hover{
+    transform: scale(1.05);
+    color: #f59e0b;
+}
+/* My projects */
+
+
+
+/* Education */
+
+
+#Education h2{
+    font-size: 3rem;
+    font-family: sans-serif; 
+    border:2px solid black;
+    display: flex;
+    height:100px;
+    width:300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+
+    margin: 0 auto;
+    margin-bottom:50px;
+}
+
+
+#Education h2:hover{
+    transition: 1s;
+    scale:1.30;
+
+}
+
+/* Education texts */
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* section */
+#Education.timeline {
+    padding: 50px 20px;
+    background: #0b1320;
+    color: white;
+}
+
+/* title */
+#Education h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    margin-top:80px;
+    color: #06b6d4;
+}
+
+/* boxes */
+#Education .box {
+    width: 60%;
+    line-height: 50px;
+    margin: 20px auto;
+    padding: 50px;
+    background:#1e293b;
+    color:#e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+/* hover effect */
+#Education .box:hover {
+    transform: scale(1.05);
+}
+
+
+/* Educatin video part */
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 40px 0;
+
+}
+
+.container h3 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #f59e0b;
+}
+
+.container p {
+    margin-bottom: 34px;
+    color: white;
+    color: #5f4d2c;
+}
+
+/* GRID PART */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* IMAGE STYLE */
+.gallery img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* hover effect */
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+/* Education video part */
+
+
+/* MAIN SECTION */
+.college-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* CARD STYLE */
+.card {
+    background: #172033;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.9);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* VIDEO */
+.video-card video {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* TEXT */
+.about-card p {
+    line-height: 1.6;
+    color: #cbd5e1;
+    font-size: 2rem;
+}
+/* Education */
+
+
+/* Experience */
+
+.edu{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin:20px;
+    padding:20px;
+}
+
+/* Animation type text */
+
+.edu h3{
+    margin-bottom: 50px;
+    font-size:3rem;
+    color: #94a3b8;
+}
+
+
+.type {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid rgb(63, 78, 167);
+    width: 0;
+    max-width: max-content;
+    animation: type 3s steps(25, end) infinite;
+}
+
+@keyframes type {
+    0% {
+        width: 0;
+    }
+    45% {
+        width: 35ch; /* এখানে text length control */
+    }
+    55% {
+        width: 43ch;
+    }
+    100% {
+        width: 0;
+    }
+}
+/* Animation type text */
+
+.edu ul{
+    font-size:2rem;
+    margin-bottom: 50px;
+}
+
+
+.edu h2{
+    font-size: 3rem;
+    font-family: sans-serif; 
+    border:2px solid black;
+    color: #06b6d4;
+    display: flex;
+    height:100px;
+    width:300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+
+    margin: 0 auto;
+    margin-bottom:50px;
+}
+
+.edu h2:hover{
+    transition: 1s;
+    scale:1.30;
+
+}
+
+.edu p{
+    font-size:2rem;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.edu h4{
+    font-size:1.5rem;
+    margin-bottom: 10px;
+}
+
+.edu table{
+    border-color: white;
+    margin-bottom: 40px;
+    box-shadow: 0 0 245px rgb(63, 78, 167);
+    padding:20px;
+    border-radius: 15px;
+}
+
+.edu table th{
+    padding: 20px;
+
+}
+
+.edu table td{
+    padding: 20px;
+
+}
+
+.edu table:hover{
+    transition: 0s;
+    border-color: #344157;
+    transform: scale(1.05)
+}
+/* Experience */
+
+
+
+/* Contact */
+
+#poo {
+    font-size: 3rem;
+    font-family: sans-serif;
+    border: 2px solid black;
+    color: #06b6d4;
+    display: flex;
+    height: 100px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+#poo:hover {
+    transition: 1s;
+    transform: scale(1.30);
+}
+
+.fix {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+/* container */
+.con3 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* cards */
+.social-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    width: 200px;
+    transition: 0.3s;
+    margin:50px;
+}
+
+.social-card:hover {
+    transform: scale(1.05);
+}
+
+/* images */
+.social-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.social-card img:hover {
+    transform: rotate(5deg) scale(1.1);
+}
+
+
+.phone {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #22c55e;
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+footer{
+    background-color:#111c2e;
+    color:#94a3b8;
+    height:200px;
+    width:100%;
+    text-align: center;
+    padding-top: 40px;
+}
+
+
+footer h5{
+    margin-top: 50px;
+    opacity: 0.8;
+}
+
+
+/* Responsive Code For Every Device*/
+
+
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+
+    main {
+        flex-direction: column;
+        text-align: center;
+        padding: 120px 30px 40px;
+    }
+
+    .project-img {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #Education .box {
+        width: 90%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .college-section {
+        grid-template-columns: 1fr;
+    }
+
+    .con3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-card {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+    }
+
+.hero-text h1{
+    color: #22c55e;
+    font-size: clamp(2rem, 8vw, 4rem);
+    margin: 10px 0;
+}
+
+.typing{
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #22c55e;
+    animation: typing 4s steps(22,end) infinite;
+}
+
+@keyframes typing{
+    0%{
+        width: 0;
+    }
+    50%{
+        width: 20ch;
+    }
+    70%{
+        width: 20ch;
+    }
+    100%{
+        width: 0;
+    }
+}
+
+
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100vh;
+
+        background: #0b1320;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 30px;
+
+        transform: translateX(100%);
+        transition: 0.4s ease;
+        z-index: 9999;
+    }
+
+    .menu.active {
+        transform: translateX(0);
+    }
+
+    .menu a {
+        font-size: 22px;
+    }
+
+    /* 🔥 NAME / TYPE FIX (MAIN PROBLEM SOLVED) */
+    .type {
+        font-size: 1.3rem;
+        color: #22c55e;
+
+        display: block;
+        width: 100%;
+
+        text-align: center;
+
+        white-space: normal;   /* important fix */
+        overflow-wrap: break-word; /* prevents overflow */
+
+        border-right: none; /* remove buggy cursor effect */
+        animation: none; /* stop problematic animation */
+    }
+
+
+
+
+    /* .edu h3{
+    color: #85b397;
+    font-size: clamp(2rem, 8vw, 4rem);
+    margin: 10px 0;
+     } */
+
+
+
+    /* .type{
+        font-size: 1rem;
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid rgb(14, 4, 34);
+
+        width: 0;
+        animation: type-mobile 5s steps(40, end) infinite;
+    }
+
+    @keyframes type-mobile {
+        0% {
+            width: 0;
+        }
+
+        50% {
+            width: 38ch;
+        }
+
+        70% {
+            width: 38ch;
+        }
+
+        100% {
+            width: 0;
+        }
+    } */
+
+
+    .edu h3{
+    color: #8c9790;
+    font-size: clamp(2rem, 2vw, 4rem);
+    margin: 10px 0;
+}
+
+.type{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #0b1320;
+    animation: typing 4s steps(22,end) infinite;
+}
+
+@keyframes type{
+    0%{
+        width: 0;
+    }
+    50%{
+        width: 30ch;
+    }
+    70%{
+        width: 30ch;
+    }
+    100%{
+        width: 0;
+    }
+}
+}
+
+
+
+
+
+
+

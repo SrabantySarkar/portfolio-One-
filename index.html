@@ -5,98 +5,266 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Priya's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <header>
-        <center>
-            <h1>Srabanty Sarkar Priya</h1>
-        </center>
 
-        <center><b>~~ Hello World ~~</b></center>
-        <hr>
+        <nav class="navbar">
+            <h1 class="logo">~ Priya ~</h1>
 
-        <nav>
-            <a href="index.html">Home</a>
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            <a href="education.html">Education</a>
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            <a href="experience.html">Experience</a>
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
-            &nbsp;&nbsp;&nbsp;
+            <div class="hamburger">
+                ☰
+            </div>
 
-            <a href="contact.html">Contact</a>
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#Projects">Projects</a>
+                <a href="#Education">Education</a>
+                <a href="#Experience">Experience</a>
+                <a href="#Contact">Contact</a>
+            </div>
 
         </nav>
 
+
+
     </header>
 
-    <hr>
-
     <main>
-        <center>
-            <img src="cutie.jpg" alt="It's Me" height="380" width="750"></img>
-        </center>
-        <br>
+
+
+        <div class="hero-text">
+            <h2>Hi, I'm</h2>
+            <!-- <h1>Srabanty Sarkar Priya</h1> -->
+            <h1 class="typing">Srabanty Sarkar Priya</h1>
+            <p id="tick">Frontend Enthusiast & Student</p>
+        </div>
+
+        <div class="hero-image">
+            <img src="cutie.jpg" alt="It's Me">
+        </div>
 
     </main>
 
-    <hr>
+    <!-- My projects -->
+
+    <section id="Projects" class="projects">
+
+        <h2>Projects</h2>
+        <p>Here are my recent works</p>
+
+        <div class="project-img">
+            <img src="one.png" alt="">
+            <img src="two.png" alt="">
+        </div>
+
+    </section>
+
+
+
+    <!-- Education -->
+
+    <section id="Education" class="timeline">
+
+        <h2>Education</h2>
+
+        <div class="box">
+            <h3>SSC</h3>
+            <p>Sreemangal Udayan Girls High School</p>
+            <p>GPA: 4.61 / 5.00</p>
+            <p>Group: Arts</p>
+        </div>
+
+        <div class="box">
+            <h3>Higher Secondary</h3>
+            <p>Srimangal Government College</p>
+            <p>1st Year (Arts)</p>
+        </div>
+
+        <div class="box">
+            <h3>Subjects</h3>
+            <ul>
+                <li>Economics</li>
+                <li>Civics</li>
+                <li>History</li>
+                <li>Logic</li>
+            </ul>
+        </div>
+
+
+        <div class="container">
+
+            <h3>My College</h3>
+
+            <p>Here are some pictures of my college:</p>
+
+            <div class="gallery">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTESAZkcy4-w04yG-GqGTbPfi1E5u34Mi1ZiQ&s"
+                    alt="Srimangal Government College">
+
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFRmZnkRLrticsCWRRsk4hiuo7li5g6mhhN0nvq7vNG5pXP4CxiRSfv-tZ84nDYnHfWrjpKsjsIoxw9SzkoPibhn2AbHNRf1iCI8XAiv_xrsJ-Ffw0l4l32QQljYRGerA7Hm2Aq=s680-w680-h510-rw"
+                    alt="College Campus">
+
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFVyrzGzpnVOfmCYNCxLQAu8RjGVsYwzH77qe3ugC1I_giy3za5beoVyaREv4QwSbHWLKJaqvHvkeeN_7NK46M7CvS6xpbBXt233afBVL6fesjHFNU4tJpEgr-kr2wGM73_z_Y=s680-w680-h510-rw"
+                    alt="College Building">
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <section class="college-section">
+
+        <div class="card video-card">
+
+            <h3>College Video</h3>
+
+            <video controls muted loop autoplay>
+                <source src="Download.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <div class="card about-card">
+
+            <h3>About Our College</h3>
+
+            <p>
+                Welcome to Srimangal Government College. Here we move forward on the
+                path of knowledge, discipline, and a better future.
+                Our aim is to build honest and skilled individuals through education.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Experience -->
+
+
+    <div id="Experience" class="edu">
+        <h2>Experience</h2>
+
+        <h3 class="type">My overall experience <br>at this college :</h3>
+
+        <ul>
+            <li>This government college is very good</li>
+            <li>I have been studying in this college for more than 7-8 months</li>
+            <li>There is very beautiful nature here</li>
+        </ul>
+
+
+
+        <p>This college has many good aspects. The teaching quality is good and the environment is very nice for
+            studying.</p>
+
+
+        <h4>There are some issues that are not very good. I have mentioned those things below in table : </h4>
+
+
+
+        <table border="2">
+            <tr>
+                <th>Advantage</th>
+                <th>Disadvantage</th>
+            </tr>
+
+            <tr>
+                <td>All classes are conducted properly here.</td>
+                <td>There is a garbage dump beside the college, which causes problems.</td>
+            </tr>
+
+            <tr>
+                <td>The college environment is very good.</td>
+                <td>There are some female teachers who come to class and spend time talking instead of teaching.</td>
+            </tr>
+
+            <tr>
+                <td>The teachers teach very well.</td>
+                <td>Many teachers do not have good behavior.</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <p>Overall, Sreemangal Government College is very good. The study environment is nice and the natural
+            surroundings are truly beautiful. The calm and green atmosphere increases students’ interest in learning.
+        </p>
+
+
+    </div>
+
+
+    <!-- Contact -->
+
+    <h2 id="poo">Contact</h2>
+    <p id="Contact" class="fix">~ You can contact me through these ~</p>
+
+
+    <div class="con3">
+
+        <div class="social-card">
+            Facebook ID :
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="https://img.magnific.com/premium-vector/vector-facebook-social-media-icon-illustration_534308-21672.jpg"
+                    alt="Facebook">
+            </a>
+        </div>
+
+        <div class="social-card">
+            GitHub ID :
+            <a href="https://github.com/SrabantySarkar?tab=repositories" target="_blank">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoh5SY3J2BsoecJ8TsxtGX-34_b5HCIG6PIA&s"
+                    alt="GitHub">
+            </a>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="social-card">
+            Phone Number :
+            <p class="phone">+880 01705875745</p>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     <footer>
+        <p>Thank you for visiting and exploring my portfolio 🖤♣️</p>
 
-        <i>Thank you for visiting and exploring my portfolio 🖤♣️</i>
-
+        <div>
+            <h5>Built by Srabanty Sarkar Priya ~</h5>
+        </div>
     </footer>
-    <br>
-    <br>
-    <br>
+
 
 </body>
 
